@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**aman-preet-singh07/aman-preet-singh07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Amanpreet Singh 👋
 
-Here are some ideas to get you started:
+### Backend Developer | Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA student passionate about building software,
+backend systems, and practical applications.
+
+I enjoy solving programming problems and developing
+applications that solve real-world problems.
+
+### 🛠️ Tech Stack
+
+- **Languages:** C, C++, Java, Python, JavaScript, HTML
+- **Backend:** Node.js
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+Projects coming soon!
+
+- Student Management System
+- Inventory Management System
+- REST API Development
+
+### 🎯 Currently Working On
+
+- Improving backend development skills
+- Building database-driven applications
+- Learning API development
+- Creating real-world software projects
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: Add your LinkedIn URL
+- Email: Add your professional email
+
+---
+
+*Building, learning, and improving every day.*
