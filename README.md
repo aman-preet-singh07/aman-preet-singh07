@@ -34,8 +34,8 @@ Projects coming soon!
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your professional email
+- LinkedIn: www.linkedin.com/in/amanpreet-singh-04227840b
+- Email: amanpreetsingh66465@gmail.com
 
 ---
 
