@@ -33,7 +33,7 @@ Projects coming soon!
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/aman-preet-singh07
 - LinkedIn: www.linkedin.com/in/amanpreet-singh-04227840b
 - Email: amanpreetsingh66465@gmail.com
 
